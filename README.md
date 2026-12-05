@@ -43,3 +43,10 @@ src/
 ```bash
 npm run build
 ```
+
+## Публикация на GitHub Pages
+
+1. Положите файлы проекта в корень репозитория (рядом с `package.json`), включая `.github/workflows/deploy.yml` и `package-lock.json`.
+2. В репозитории: Settings → Pages → Source → **GitHub Actions**.
+3. Отправьте код в ветку `main`. Workflow соберёт сайт и опубликует его.
+4. Адрес: `https://<ваш-логин>.github.io/<имя-репозитория>/`.
